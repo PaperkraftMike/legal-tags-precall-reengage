@@ -9,7 +9,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Oswald:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Tracking scripts: Facebook Pixel, Hyros universal script, Microsoft
        Clarity. Inbound URL parameters are preserved through to the CTA. -->
@@ -52,107 +52,102 @@
 
   <style>
     :root {
-      --paper:    #f5f1e8;
-      --paper-2:  #faf8f4;
-      --paper-3:  #e8e2d4;
-      --line:     #e5e0d5;
-      --line-2:   #d4cfc4;
-      --ink:      #1a1a1a;
-      --navy:     #1e3a5f;
-      --maroon:   #8b1a1a;
-      --maroon-d: #6d1515;
-      --blue-bg:  #f0f7ff;
-      --green:    #2d7a2d;
+      --black:     #0b0b0d;
+      --navy:      #1e3a5f;
+      --navy-2:    #16273f;
+      --gold:      #f2b705;
+      --gold-soft: #ffde92;
+      --ink:       #15181d;
+      --muted:     #5b6472;
+      --line:      #e3e6eb;
+      --bg:        #ffffff;
+      --bg-alt:    #f5f6f8;
+      --green:     #188f4a;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'DM Mono', monospace;
-      background: var(--paper);
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
       color: var(--ink);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
     .wrap { max-width: 720px; margin: 0 auto; padding: 0 22px; }
 
-    /* ---------- Masthead / advertorial label ---------- */
-    .masthead {
-      border-bottom: 2px solid var(--ink);
-      background: var(--paper-2);
-    }
+    /* ---------- Masthead (funnel look: black bar + plate logo + gold stripe) ---------- */
+    .masthead { background: var(--black); }
     .masthead .wrap {
       display: flex; align-items: center; justify-content: space-between;
-      padding-top: 14px; padding-bottom: 14px;
+      padding-top: 12px; padding-bottom: 12px;
     }
-    .brandmark {
-      font-family: 'Oswald', sans-serif; font-weight: 700;
-      letter-spacing: 1px; font-size: 20px; text-transform: uppercase;
-      color: var(--navy);
-    }
+    .masthead .logo { height: 40px; width: auto; display: block; }
     .ad-label {
-      font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
-      color: #8a8576; border: 1px solid var(--line-2);
-      padding: 4px 8px; border-radius: 2px;
+      font-family: 'Oswald', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase;
+      color: var(--gold-soft);
     }
+    .gold-stripe { height: 4px; background: linear-gradient(90deg, var(--gold), var(--gold-soft)); }
 
     /* ---------- Article head ---------- */
     .article { padding: 34px 0 10px; }
     .kicker {
-      font-family: 'Oswald', sans-serif; font-weight: 600;
-      letter-spacing: 3px; text-transform: uppercase; font-size: 12px;
-      color: var(--maroon); margin-bottom: 16px;
+      display: inline-block; font-family: 'Oswald', sans-serif; font-weight: 600;
+      letter-spacing: 1.5px; text-transform: uppercase; font-size: 11px;
+      color: var(--black); background: var(--gold);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 16px;
     }
     h1 {
       font-family: 'Oswald', sans-serif; font-weight: 700;
       font-size: clamp(30px, 6.6vw, 46px); line-height: 1.08;
-      letter-spacing: -0.3px; color: var(--ink); margin-bottom: 18px;
+      letter-spacing: 0.2px; color: var(--navy); margin-bottom: 18px;
     }
     .standfirst {
-      font-family: 'Libre Baskerville', serif; font-size: 18px;
-      line-height: 1.55; color: #33312b; margin-bottom: 22px;
+      font-family: 'Inter', sans-serif; font-size: 18px; font-weight: 400;
+      line-height: 1.55; color: var(--ink); margin-bottom: 22px;
     }
     .byline {
       display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
-      font-size: 12px; color: #6f6a5d; letter-spacing: 0.5px;
+      font-size: 12px; color: var(--muted); letter-spacing: 0.3px;
       border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
       padding: 12px 0; margin-bottom: 28px;
     }
-    .byline strong { color: var(--ink); font-weight: 500; }
-    .byline .dot { color: var(--line-2); }
+    .byline strong { color: var(--ink); font-weight: 600; }
+    .byline .dot { color: #c3c9d2; }
 
     /* ---------- Body ---------- */
     .body p {
-      font-family: 'Libre Baskerville', serif;
-      font-size: 17px; line-height: 1.72; color: #2a2823;
+      font-family: 'Inter', sans-serif;
+      font-size: 17px; line-height: 1.72; color: #2f333a;
       margin-bottom: 20px;
     }
     .body p.lead-cap::first-letter {
       font-family: 'Oswald', sans-serif; font-weight: 700;
       font-size: 58px; line-height: 0.78; float: left;
-      padding: 6px 10px 0 0; color: var(--maroon);
+      padding: 6px 10px 0 0; color: var(--navy);
     }
     h2 {
       font-family: 'Oswald', sans-serif; font-weight: 600;
-      font-size: 24px; letter-spacing: -0.2px; color: var(--navy);
-      margin: 34px 0 14px;
+      font-size: 24px; letter-spacing: 0.2px; text-transform: uppercase;
+      color: var(--navy); margin: 34px 0 14px;
     }
 
     /* ---------- Pull quote ---------- */
     .pull {
-      border-left: 4px solid var(--maroon);
-      background: var(--paper-2);
-      padding: 18px 20px; margin: 26px 0;
+      border-left: 4px solid var(--gold);
+      background: var(--bg-alt);
+      padding: 18px 20px; margin: 26px 0; border-radius: 0 8px 8px 0;
     }
-    .pull .stars { color: #e0a126; letter-spacing: 2px; font-size: 14px; margin-bottom: 8px; }
+    .pull .stars { color: var(--gold); letter-spacing: 2px; font-size: 14px; margin-bottom: 8px; }
     .pull blockquote {
-      font-family: 'Libre Baskerville', serif; font-style: italic;
-      font-size: 17px; line-height: 1.6; color: #2a2823; margin-bottom: 10px;
+      font-family: 'Inter', sans-serif; font-style: italic;
+      font-size: 17px; line-height: 1.6; color: #2f333a; margin-bottom: 10px;
     }
     .pull cite {
-      font-style: normal; font-family: 'DM Mono', monospace; font-size: 12px;
-      color: var(--navy); letter-spacing: 0.5px;
+      font-style: normal; font-family: 'Oswald', sans-serif; font-size: 12px;
+      color: var(--navy); letter-spacing: 0.5px; text-transform: uppercase; font-weight: 600;
     }
-    .pull cite span { color: #8a8576; }
+    .pull cite span { color: var(--muted); text-transform: none; font-weight: 400; }
 
     /* ---------- Steps ---------- */
     .steps { margin: 22px 0 6px; counter-reset: step; }
@@ -164,7 +159,7 @@
     .step .num {
       counter-increment: step; flex: 0 0 auto;
       width: 38px; height: 38px; border-radius: 50%;
-      background: var(--navy); color: var(--paper);
+      background: var(--navy); color: #fff;
       font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 18px;
       display: flex; align-items: center; justify-content: center;
     }
@@ -173,41 +168,41 @@
       font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 17px;
       letter-spacing: 0.2px; margin-bottom: 3px; color: var(--ink);
     }
-    .step p { font-size: 14px; color: #4a463d; line-height: 1.55; margin: 0; }
+    .step p { font-size: 14px; color: var(--muted); line-height: 1.55; margin: 0; }
 
     /* ---------- Objection cards ---------- */
     .cards { display: grid; gap: 14px; margin: 18px 0 6px; }
     .card {
-      border: 1px solid var(--line-2); border-radius: 4px;
-      background: var(--paper-2); padding: 16px 18px;
+      border: 1px solid var(--line); border-radius: 12px;
+      background: var(--bg-alt); padding: 16px 18px;
     }
     .card .worry {
       font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 15px;
-      color: var(--maroon); margin-bottom: 6px;
+      color: var(--navy); margin-bottom: 6px;
     }
     .card .worry::before { content: "“"; }
     .card .worry::after  { content: "”"; }
-    .card p { font-size: 14px; color: #3a372f; line-height: 1.58; margin: 0; }
+    .card p { font-size: 14px; color: #3a3f47; line-height: 1.58; margin: 0; }
 
     /* ---------- CTA ---------- */
     .cta-block {
-      background: var(--navy); color: var(--paper);
-      border-radius: 6px; padding: 28px 24px; margin: 34px 0;
+      background: var(--navy); color: #fff;
+      border-radius: 14px; padding: 30px 24px; margin: 34px 0;
       text-align: center;
     }
-    .cta-block h2 { color: var(--paper); margin: 0 0 8px; }
-    .cta-block p { font-family: 'DM Mono', monospace; font-size: 14px; color: #cdd8e6; margin-bottom: 18px; }
+    .cta-block h2 { color: #fff; margin: 0 0 8px; }
+    .cta-block p { font-family: 'Inter', sans-serif; font-size: 14px; color: rgba(255,255,255,0.82); margin-bottom: 18px; }
     .btn {
       display: inline-block; cursor: pointer; border: none;
-      background: var(--maroon); color: #fff;
-      font-family: 'Oswald', sans-serif; font-weight: 600;
-      font-size: 17px; letter-spacing: 0.6px; text-transform: uppercase;
-      text-decoration: none; padding: 16px 30px; border-radius: 4px;
-      box-shadow: 0 3px 0 var(--maroon-d); transition: transform .05s ease;
+      background: var(--gold); color: var(--black);
+      font-family: 'Oswald', sans-serif; font-weight: 700;
+      font-size: 16px; letter-spacing: 1px; text-transform: uppercase;
+      text-decoration: none; padding: 15px 30px; border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(242,183,5,0.32); transition: transform .05s ease;
     }
-    .btn:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--maroon-d); }
+    .btn:active { transform: translateY(2px); }
     .cta-inline { text-align: center; margin: 30px 0; }
-    .reassure { font-size: 12px; color: #8a8576; margin-top: 14px; letter-spacing: 0.4px; }
+    .reassure { font-size: 12px; color: rgba(255,255,255,0.7); margin-top: 14px; letter-spacing: 0.3px; }
 
     .trust-row {
       display: flex; gap: 18px; justify-content: center; flex-wrap: wrap;
@@ -219,13 +214,14 @@
       display: block; font-family: 'Oswald', sans-serif; font-weight: 700;
       font-size: 26px; color: var(--navy); line-height: 1;
     }
-    .trust-row .stat span { font-size: 11px; color: #6f6a5d; letter-spacing: 0.5px; text-transform: uppercase; }
+    .trust-row .stat span { font-size: 11px; color: var(--muted); letter-spacing: 0.5px; text-transform: uppercase; }
 
     footer {
-      border-top: 2px solid var(--ink); background: var(--paper-2);
-      margin-top: 30px; padding: 22px 0 36px;
+      background: var(--black); color: #fff;
+      margin-top: 30px; padding: 34px 0 40px; text-align: center;
     }
-    footer p { font-size: 11px; color: #8a8576; line-height: 1.6; }
+    footer .logo { height: 38px; margin: 0 auto 14px; display: block; }
+    footer p { font-size: 11px; color: rgba(255,255,255,0.6); line-height: 1.6; }
   </style>
 </head>
 <body>
@@ -233,10 +229,11 @@
   <!-- ===================== MASTHEAD ===================== -->
   <header class="masthead">
     <div class="wrap">
-      <div class="brandmark">Legal&nbsp;Tags</div>
-      <div class="ad-label">Customer Briefing</div>
+      <img class="logo" src="legal-tags-plate.png" alt="Legal Tags" />
+      <span class="ad-label">Customer Briefing</span>
     </div>
   </header>
+  <div class="gold-stripe"></div>
 
   <main class="wrap article">
     <div class="kicker">You started — but never finished</div>
@@ -393,6 +390,7 @@
   </main>
 
   <footer>
+    <img class="logo" src="legal-tags-plate.png" alt="Legal Tags" />
     <div class="wrap">
       <p>
         Legal Tags assists with Montana vehicle registration and titling — including
